@@ -2,10 +2,10 @@
   "counts": {
     "records_seen": 303,
     "records_enumerated": 303,
-    "records_skipped": 0,
-    "records_fetched": 303,
+    "records_skipped": 303,
+    "records_fetched": 0,
     "records_unchanged": 0,
-    "records_written": 303,
+    "records_written": 0,
     "records_failed": 0,
     "records_unindexed": 303,
     "records_pruned": 0,
@@ -1539,14 +1539,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-26T12:41:58+00:00",
-  "finished_at": "2026-12-26T12:45:19+00:00",
-  "duration_seconds": 200.153,
+  "started_at": "2026-12-26T19:07:24+00:00",
+  "finished_at": "2026-12-26T19:07:36+00:00",
+  "duration_seconds": 12.358,
   "version": 1,
   "dataset": "aami",
   "repository": "relaton/relaton-data-aami",
-  "run_id": "51949201816",
-  "source_revision": "7c36d26ee1636b30678b645009c293a702df61b5",
+  "run_id": "51994243459",
+  "source_revision": "6cf0dd859e61cf4aa087abbf345732bd48c296e2",
   "options": {
     "output": ".",
     "limit": null,
@@ -1565,16 +1565,16 @@
     "positionals": []
   },
   "http": {
-    "requests": 4,
-    "retries": 2,
-    "throttled": 2
+    "requests": 2,
+    "retries": 0,
+    "throttled": 0
   },
   "pacing": {
     "gap": 0.5,
-    "requests": 4,
+    "requests": 2,
     "slept": 0.0,
     "throttle_rounds": 0,
-    "throttled": 2,
+    "throttled": 0,
     "gave_up": false
   }
 }
