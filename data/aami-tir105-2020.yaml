@@ -1,0 +1,56 @@
+---
+id: AAMITIR1052020
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: AAMI TIR105:2020; Risk management guidance for combination products
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570207709
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570207709
+docidentifier:
+- content: AAMI TIR105:2020
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570207709
+  type: DOI
+- content: '9781570207709'
+  type: ISBN
+date:
+- type: issued
+  at: '2020-09-10'
+- type: published
+  at: '2020-09-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2020'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: technical-information-report
+  flavor: aami

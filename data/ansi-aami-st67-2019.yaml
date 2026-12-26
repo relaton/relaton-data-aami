@@ -1,0 +1,58 @@
+---
+id: ANSIAAMIST672019
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/AAMI ST67:2019; Sterilization of health care products— Requirements
+    and guidance for selecting a sterility assurance level (SAL) for products labeled
+    “sterile”
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570207273
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570207273
+docidentifier:
+- content: ANSI/AAMI ST67:2019
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570207273
+  type: DOI
+- content: '9781570207273'
+  type: ISBN
+date:
+- type: issued
+  at: 2019-01
+- type: published
+  at: 2019-01
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2019'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: standard
+  flavor: aami

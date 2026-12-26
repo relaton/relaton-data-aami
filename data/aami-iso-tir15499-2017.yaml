@@ -1,0 +1,57 @@
+---
+id: AAMIISOTIR154992017
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: AAMI/ISO TIR15499:2017; Biological evaluation of medical devices—Guidance
+    on the conduct of biological evaluation within a risk management process
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570206870
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570206870
+docidentifier:
+- content: AAMI/ISO TIR15499:2017
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570206870
+  type: DOI
+- content: '9781570206870'
+  type: ISBN
+date:
+- type: issued
+  at: '2017-06-11'
+- type: published
+  at: '2017-06-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2017'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: technical-information-report
+  flavor: aami

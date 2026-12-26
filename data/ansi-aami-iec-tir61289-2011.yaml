@@ -1,0 +1,57 @@
+---
+id: ANSIAAMIIECTIR612892011
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/AAMI/IEC TIR61289:2011; High frequency surgical equipment - Operation
+    and maintenance
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570204357
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570204357
+docidentifier:
+- content: ANSI/AAMI/IEC TIR61289:2011
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570204357
+  type: DOI
+- content: '9781570204357'
+  type: ISBN
+date:
+- type: issued
+  at: '2011-12-19'
+- type: published
+  at: '2011-12-19'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2011'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: technical-information-report
+  flavor: aami

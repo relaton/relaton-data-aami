@@ -1,0 +1,56 @@
+---
+id: AAMITIR712017R2020
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: AAMI TIR71:2017/(R)2020; Guidance for logging of alarm system data
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570206771
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570206771
+docidentifier:
+- content: AAMI TIR71:2017/(R)2020
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570206771
+  type: DOI
+- content: '9781570206771'
+  type: ISBN
+date:
+- type: issued
+  at: '2017-08-11'
+- type: published
+  at: '2017-08-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2017'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: technical-information-report
+  flavor: aami

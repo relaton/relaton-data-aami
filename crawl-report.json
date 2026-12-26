@@ -1,0 +1,1580 @@
+{
+  "counts": {
+    "records_seen": 303,
+    "records_enumerated": 303,
+    "records_skipped": 0,
+    "records_fetched": 303,
+    "records_unchanged": 0,
+    "records_written": 303,
+    "records_failed": 0,
+    "records_unindexed": 303,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 0,
+    "files_written": 0
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [
+      {
+        "file": "data/aami-cr34971-2022.yaml",
+        "id": "AAMI/CR34971:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-cr500-2019.yaml",
+        "id": "AAMI CR500:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-cr510-2021.yaml",
+        "id": "AAMI/CR510:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-cr515-2025.yaml",
+        "id": "AAMI CR515:2025",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-cr517-2026.yaml",
+        "id": "AAMI CR517:2026",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-hit1000-3-ps-2019.yaml",
+        "id": "AAMI HIT1000-3 (PS):2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-hit1000-4-ps-2020.yaml",
+        "id": "AAMI HIT1000-4 (PS):2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iec-tir60878-2015.yaml",
+        "id": "AAMI/IEC TIR60878:2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iec-tir62366-2-2016.yaml",
+        "id": "AAMI/IEC TIR62366-2:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iec-tir80001-2-8-2016.yaml",
+        "id": "AAMI/IEC TIR80001-2-8:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iec-tir80002-3-2016.yaml",
+        "id": "AAMI/IEC TIR80002-3:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-13485-2016.yaml",
+        "id": "AAMI/ISO 13485:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-iec-guide-63-2019.yaml",
+        "id": "AAMI/ISO/IEC Guide 63:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir10974-2018.yaml",
+        "id": "AAMI/ISO TIR10974:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir10993-19-2020.yaml",
+        "id": "AAMI/ISO TIR10993-19:2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir11137-4-2022.yaml",
+        "id": "AAMI/ISO TIR11137-4:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir15499-2017.yaml",
+        "id": "AAMI/ISO TIR15499:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir16775-2023.yaml",
+        "id": "AAMI/ISO TIR16775:2023",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir17665-3-2014-r-2016.yaml",
+        "id": "AAMI/ISO TIR17665-3:2014/(R)2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir20416-2020.yaml",
+        "id": "AAMI/ISO TIR20416:2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir21387-2023.yaml",
+        "id": "AAMI/ISO TIR21387:2023",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir21900-2018.yaml",
+        "id": "AAMI/ISO TIR21900:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir22442-4-2011-r-2016.yaml",
+        "id": "AAMI/ISO TIR22442-4:2011/(R)2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir22456-2022.yaml",
+        "id": "AAMI/ISO TIR22456:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir24971-2020.yaml",
+        "id": "AAMI/ISO TIR24971: 2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir80001-2-6-2014.yaml",
+        "id": "AAMI/ISO TIR80001-2-6:2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-iso-tir80002-2-2017.yaml",
+        "id": "AAMI/ISO TIR80002-2:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-rt2-2017.yaml",
+        "id": "AAMI RT2:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-rt3-2020.yaml",
+        "id": "AAMI RT3:2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir100-2021.yaml",
+        "id": "AAMI TIR100:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir101-2021.yaml",
+        "id": "AAMI TIR101:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir102-2019.yaml",
+        "id": "AAMI TIR102:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir104-2022.yaml",
+        "id": "AAMI TIR104:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir105-2020.yaml",
+        "id": "AAMI TIR105:2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir106-2024.yaml",
+        "id": "AAMI TIR106:2024",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir107-2026.yaml",
+        "id": "AAMI TIR107:2026",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir11-2005-r-2026.yaml",
+        "id": "AAMI TIR11:2005/(R)2026",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir115-2026.yaml",
+        "id": "AAMI TIR115:2026",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir12-2020.yaml",
+        "id": "AAMI TIR12:2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir124-2-2026.yaml",
+        "id": "AAMI TIR124-2:2026",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir130-2025.yaml",
+        "id": "AAMI TIR130:2025",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir14-2016-r-2020.yaml",
+        "id": "AAMI TIR14:2016/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir15-2016-r-2020.yaml",
+        "id": "AAMI TIR15:2016/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir16-2017-r-2020.yaml",
+        "id": "AAMI TIR16:2017/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir16-2023.yaml",
+        "id": "AAMI TIR16:2023",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir17-2017-r-2020.yaml",
+        "id": "AAMI TIR17:2017/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir18-2010.yaml",
+        "id": "AAMI TIR18:2010",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir21-2017-r-2020.yaml",
+        "id": "AAMI TIR21:2017/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir23-1999-r-2019.yaml",
+        "id": "AAMI TIR23:1999(R)2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir24-1999-r-2019.yaml",
+        "id": "AAMI TIR24:1999(R)2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir28-2016-r-2020.yaml",
+        "id": "AAMI TIR28:2016/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir29-2012-r-2017.yaml",
+        "id": "AAMI TIR29:2012/(R)2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir30-2011-r-2016-historical.yaml",
+        "id": "AAMI TIR30:2011/(R)2016 [HISTORICAL]",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir31-2008.yaml",
+        "id": "AAMI TIR31:2008",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir34-2014-r-2021.yaml",
+        "id": "AAMI TIR34:2014/(R)2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir34971-2023.yaml",
+        "id": "AAMI TIR34971:2023",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir35-2016-r-2021.yaml",
+        "id": "AAMI TIR35:2016/(R)2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir37-2013.yaml",
+        "id": "AAMI TIR37:2013",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir38-2019.yaml",
+        "id": "AAMI TIR38:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir39-2009-r-2017.yaml",
+        "id": "AAMI TIR39:2009/(R)2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir40-2018.yaml",
+        "id": "AAMI TIR40:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir41-2011-r-2020.yaml",
+        "id": "AAMI TIR41:2011/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir43-2021.yaml",
+        "id": "AAMI TIR43:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir44-2012.yaml",
+        "id": "AAMI TIR44:2012",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir45-2012-r-2018.yaml",
+        "id": "AAMI TIR45:2012/(R)2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir45-2023-redline.yaml",
+        "id": "AAMI TIR45:2023 (Redline)",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir45-2023.yaml",
+        "id": "AAMI TIR45:2023",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir48-2015-r-2021.yaml",
+        "id": "AAMI TIR48:2015/(R)2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir48-2024.yaml",
+        "id": "AAMI TIR48:2024",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir49-2013-r-2020.yaml",
+        "id": "AAMI TIR49:2013/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir50-2014-r-2017.yaml",
+        "id": "AAMI TIR50:2014/(R)2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir51-2014-r-2017.yaml",
+        "id": "AAMI TIR51:2014/(R)2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir52-2014-r-2017.yaml",
+        "id": "AAMI TIR52:2014/(R)2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir52-2026.yaml",
+        "id": "AAMI TIR52:2026",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir55-2014-r-2017.yaml",
+        "id": "AAMI TIR55:2014/(R)2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir56-2013-r-2020.yaml",
+        "id": "AAMI TIR56:2013/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir57-2016-r-2019.yaml",
+        "id": "AAMI TIR57:2016/(R)2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir58-2021.yaml",
+        "id": "AAMI TIR58:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir59-2017.yaml",
+        "id": "AAMI TIR59:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir60-2014-r-2019.yaml",
+        "id": "AAMI TIR60:2014/(R)2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir61-2014-r-2019.yaml",
+        "id": "AAMI TIR61:2014/(R)2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir62-2014-r-2019.yaml",
+        "id": "AAMI TIR62: 2014/(R)2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir63-2014-r-2020.yaml",
+        "id": "AAMI TIR63:2014/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir65-2015-r-2022.yaml",
+        "id": "AAMI TIR65:2015/(R)2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir66-2017-r-2020.yaml",
+        "id": "AAMI TIR66:2017/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir67-2018-r-2022.yaml",
+        "id": "AAMI TIR67:2018/(R)2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir68-2018-r-2022.yaml",
+        "id": "AAMI TIR68:2018/(R)2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir69-2017-r-2020.yaml",
+        "id": "AAMI TIR69:2017/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir71-2017-r-2020.yaml",
+        "id": "AAMI TIR71:2017/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir72-2017.yaml",
+        "id": "AAMI TIR72:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir74-2016-r-2021.yaml",
+        "id": "AAMI TIR74:2016/(R)2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir75-2019.yaml",
+        "id": "AAMI TIR75:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir76-2021.yaml",
+        "id": "AAMI TIR76:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir77-2018.yaml",
+        "id": "AAMI TIR77:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir79-2018.yaml",
+        "id": "AAMI TIR79:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir9-1992-r-2019.yaml",
+        "id": "AAMI TIR9:1992/(R)2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir97-2019.yaml",
+        "id": "AAMI TIR97:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/aami-tir99-2024.yaml",
+        "id": "AAMI TIR99:2024",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-2700-1-2019.yaml",
+        "id": "ANSI/AAMI 2700-1:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-2700-2-1-2022.yaml",
+        "id": "ANSI/AAMI 2700-2-1:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-be83-2006-r-2011.yaml",
+        "id": "ANSI/AAMI BE83:2006/(R)2011",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-bp22-1994-r-2016.yaml",
+        "id": "ANSI/AAMI BP22:1994/(R)2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-ci86-2017.yaml",
+        "id": "ANSI/AAMI CI86:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-cn27-2021.yaml",
+        "id": "ANSI/AAMI CN27:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-ec12-2000-r-2020.yaml",
+        "id": "ANSI/AAMI EC12:2000/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-ec53-2013-r-2020.yaml",
+        "id": "ANSI/AAMI EC53:2013/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-ec57-2012-r-2020.yaml",
+        "id": "ANSI/AAMI EC57:2012/(R)2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-eq56-2013.yaml",
+        "id": "ANSI/AAMI EQ56:2013",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-eq89-2015.yaml",
+        "id": "ANSI/AAMI EQ89:2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-eq93-2019.yaml",
+        "id": "ANSI/AAMI EQ93:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-es60601-1-2005-r-2012-a2-2021.yaml",
+        "id": "ANSI/AAMI ES60601-1:2005/(R)2012/A2:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-ha60601-1-11-2015-a1-2021.yaml",
+        "id": "ANSI/AAMI HA60601-1-11:2015/A1:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-ha60601-1-11-2015.yaml",
+        "id": "ANSI/AAMI HA60601-1-11:2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-he75-2009-r-2018.yaml",
+        "id": "ANSI/AAMI HE75:2009/(R)2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-he75-2025.yaml",
+        "id": "ANSI/AAMI HE75:2025",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-hit1000-1-2022.yaml",
+        "id": "ANSI/AAMI HIT1000-1:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-1-12-2016-a1-2021.yaml",
+        "id": "ANSI/AAMI/IEC 60601-1-12:2016/A1:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-1-12-2016.yaml",
+        "id": "ANSI/AAMI/IEC 60601-1-12:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-1-2-2014-a1-2021.yaml",
+        "id": "ANSI/AAMI/IEC 60601-1-2:2014/A1:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-1-2-2014.yaml",
+        "id": "ANSI/AAMI/IEC 60601-1-2:2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-1-8-2006-a2-2021.yaml",
+        "id": "ANSI/AAMI/IEC 60601-1-8:2006/A2:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-2-16-2018.yaml",
+        "id": "ANSI/AAMI/IEC 60601-2-16:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-2-2-2017.yaml",
+        "id": "ANSI/AAMI/IEC 60601-2-2:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-2-25-2011-r-2016.yaml",
+        "id": "ANSI/AAMI/IEC 60601-2-25:2011/(R)2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-2-27-2011-r-2016.yaml",
+        "id": "ANSI/AAMI/IEC 60601-2-27:2011/(R)2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-2-39-2018.yaml",
+        "id": "ANSI/AAMI/IEC 60601-2-39:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-2-4-2010-a1-2018-redline-version.yaml",
+        "id": "ANSI/AAMI/IEC 60601-2-4:2010/A1:2018 (Redline Version)",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-2-4-2010-a1-2018.yaml",
+        "id": "ANSI/AAMI/IEC 60601-2-4:2010/A1:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-60601-2-47-2012-r-2016.yaml",
+        "id": "ANSI/AAMI/IEC 60601-2-47:2012/(R)2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-62304-2006-and-a1-2016.yaml",
+        "id": "ANSI/AAMI/IEC 62304:2006 and A1:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-62366-1-2015-r-2021-plus-amd1-2020.yaml",
+        "id": "ANSI/AAMI/IEC 62366-1:2015/(R)2021+AMD1:2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-80001-1-2010.yaml",
+        "id": "ANSI/AAMI/IEC 80001-1:2010",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-80601-2-30-2018.yaml",
+        "id": "ANSI/AAMI/IEC 80601-2-30:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-80601-2-58-2014-a1-2016.yaml",
+        "id": "ANSI/AAMI/IEC 80601-2-58:2014/A1:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-80601-2-58-2014.yaml",
+        "id": "ANSI/AAMI/IEC 80601-2-58:2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-80601-2-58-2024.yaml",
+        "id": "ANSI/AAMI/IEC 80601-2-58:2024",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-80601-2-77-2020.yaml",
+        "id": "ANSI/AAMI/IEC 80601-2-77:2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-80601-2-78-2020.yaml",
+        "id": "ANSI/AAMI/IEC 80601-2-78:2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-tir61289-2011.yaml",
+        "id": "ANSI/AAMI/IEC TIR61289:2011",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-tir62296-2009.yaml",
+        "id": "ANSI/AAMI/IEC TIR62296:2009",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-tir62348-2012.yaml",
+        "id": "ANSI/AAMI/IEC TIR62348:2012",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-tir62354-2015.yaml",
+        "id": "ANSI/AAMI/IEC TIR62354:2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-tir80001-2-1-2012.yaml",
+        "id": "ANSI/AAMI/IEC TIR80001-2-1:2012",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-tir80001-2-2-2012.yaml",
+        "id": "ANSI/AAMI/IEC TIR80001-2-2:2012",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-tir80001-2-3-2012.yaml",
+        "id": "ANSI/AAMI/IEC TIR80001-2-3:2012",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-tir80001-2-4-2012.yaml",
+        "id": "ANSI/AAMI/IEC TIR80001-2-4:2012",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-tir80001-2-5-2014.yaml",
+        "id": "ANSI/AAMI/IEC TIR80001-2-5:2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-tir80001-2-7-2014.yaml",
+        "id": "ANSI/AAMI/IEC TIR80001-2-7:2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iec-tir80002-1-2009.yaml",
+        "id": "ANSI/AAMI/IEC TIR80002-1:2009",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-1-2018.yaml",
+        "id": "ANSI/AAMI/ISO 10993-1:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-10-2010-r-2014.yaml",
+        "id": "ANSI/AAMI/ISO 10993-10:2010/(R)2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-11-2017.yaml",
+        "id": "ANSI/AAMI/ISO 10993-11:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-12-2012.yaml",
+        "id": "ANSI/AAMI/ISO 10993-12:2012",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-13-2010-r-2014.yaml",
+        "id": "ANSI/AAMI/ISO 10993-13:2010/(R)2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-14-2001-r-2011.yaml",
+        "id": "ANSI/AAMI/ISO 10993-14:2001/(R)2011",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-15-2019.yaml",
+        "id": "ANSI/AAMI/ISO 10993-15:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-16-2017.yaml",
+        "id": "ANSI/AAMI/ISO 10993-16:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-17-2002-r-2012.yaml",
+        "id": "ANSI/AAMI/ISO 10993-17:2002/(R)2012",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-2-2006-r-2014.yaml",
+        "id": "ANSI/AAMI/ISO 10993-2:2006/(R)2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-3-2014.yaml",
+        "id": "ANSI/AAMI/ISO 10993-3:2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-4-2017.yaml",
+        "id": "ANSI/AAMI/ISO 10993-4:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-5-2009-r-2014.yaml",
+        "id": "ANSI/AAMI/ISO 10993-5:2009/(R)2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-6-2016.yaml",
+        "id": "ANSI/AAMI/ISO 10993-6:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-7-2008-r-2012.yaml",
+        "id": "ANSI/AAMI/ISO 10993-7:2008/(R)2012",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-10993-9-2009-r-2014.yaml",
+        "id": "ANSI/AAMI/ISO 10993-9:2009/(R)2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11135-2014-a1-2018.yaml",
+        "id": "ANSI/AAMI/ISO 11135:2014/A1:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11135-2014.yaml",
+        "id": "ANSI/AAMI/ISO 11135:2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11137-2-2013-r-2019.yaml",
+        "id": "ANSI/AAMI/ISO 11137-2:2013/(R)2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11137-3-2017.yaml",
+        "id": "ANSI/AAMI/ISO 11137-3:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11138-1-2017.yaml",
+        "id": "ANSI/AAMI/ISO 11138-1:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11138-2-2017.yaml",
+        "id": "ANSI/AAMI/ISO 11138-2:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11138-3-2017.yaml",
+        "id": "ANSI/AAMI/ISO 11138-3:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11138-4-2017.yaml",
+        "id": "ANSI/AAMI/ISO 11138-4:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11138-5-2017.yaml",
+        "id": "ANSI/AAMI/ISO 11138-5:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11138-7-2019.yaml",
+        "id": "ANSI/AAMI/ISO 11138-7:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11138-8-2023.yaml",
+        "id": "ANSI/AAMI/ISO 11138-8:2023",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11140-1-2014.yaml",
+        "id": "ANSI/AAMI/ISO 11140-1:2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11140-3-2007-r-2015.yaml",
+        "id": "ANSI/AAMI/ISO 11140-3:2007/(R)2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11140-4-2007-r-2015.yaml",
+        "id": "ANSI/AAMI/ISO 11140-4:2007/(R)2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11140-5-2007-r-2015.yaml",
+        "id": "ANSI/AAMI/ISO 11140-5:2007/(R)2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11140-6-2024.yaml",
+        "id": "ANSI/AAMI/ISO 11140-6:2024",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11607-1-2019.yaml",
+        "id": "ANSI/AAMI/ISO 11607-1:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11607-2-2019.yaml",
+        "id": "ANSI/AAMI/ISO 11607-2:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11658-2012.yaml",
+        "id": "ANSI/AAMI/ISO 11658:2012",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11737-1-2018-a1-2021.yaml",
+        "id": "ANSI/AAMI/ISO 11737-1:2018/A1:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11737-1-2018.yaml",
+        "id": "ANSI/AAMI/ISO 11737-1:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11737-2-2019.yaml",
+        "id": "ANSI/AAMI/ISO 11737-2:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-11737-3-2023.yaml",
+        "id": "ANSI/AAMI/ISO 11737-3:2023",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-13004-2022.yaml",
+        "id": "ANSI/AAMI/ISO 13004:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-13022-2012.yaml",
+        "id": "ANSI/AAMI/ISO 13022:2012",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-13408-2-2018.yaml",
+        "id": "ANSI/AAMI/ISO 13408-2:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-13408-3-2006-r-2015.yaml",
+        "id": "ANSI/AAMI/ISO 13408-3:2006/(R)2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-13408-4-2005-r-2014.yaml",
+        "id": "ANSI/AAMI/ISO 13408-4:2005/(R)2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-13408-5-2006-r-2015.yaml",
+        "id": "ANSI/AAMI/ISO 13408-5:2006/(R)2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-13408-7-2012-r-2018.yaml",
+        "id": "ANSI/AAMI/ISO 13408-7:2012/(R)2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-13485-2016-r-2019.yaml",
+        "id": "ANSI/AAMI/ISO 13485:2016/(R)2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-14117-2019.yaml",
+        "id": "ANSI/AAMI/ISO 14117:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-14155-2020.yaml",
+        "id": "ANSI/AAMI/ISO 14155:2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-14160-2011-r-2016.yaml",
+        "id": "ANSI/AAMI/ISO 14160:2011/(R)2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-14708-1-2014.yaml",
+        "id": "ANSI/AAMI/ISO 14708-1:2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-14708-3-2017.yaml",
+        "id": "ANSI/AAMI/ISO 14708-3:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-14708-4-2008-r-2011.yaml",
+        "id": "ANSI/AAMI/ISO 14708-4:2008/(R)2011",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-14937-2009-r-2013.yaml",
+        "id": "ANSI/AAMI/ISO 14937:2009/(R)2013",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-14971-2019.yaml",
+        "id": "ANSI/AAMI/ISO 14971:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-15223-1-2016.yaml",
+        "id": "ANSI/AAMI/ISO 15223-1:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-15223-1-2022.yaml",
+        "id": "ANSI/AAMI/ISO 15223-1:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-15223-2-2010-r-2016.yaml",
+        "id": "ANSI/AAMI/ISO 15223-2:2010/(R)2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-15674-2016.yaml",
+        "id": "ANSI/AAMI/ISO 15674:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-15675-2016.yaml",
+        "id": "ANSI/AAMI/ISO 15675:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-15676-2016.yaml",
+        "id": "ANSI/AAMI/ISO 15676:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-15882-2008-r-2025.yaml",
+        "id": "ANSI/AAMI/ISO 15882:2008/(R)2025",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-16142-1-2016.yaml",
+        "id": "ANSI/AAMI/ISO 16142-1:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-16142-2-2017.yaml",
+        "id": "ANSI/AAMI/ISO 16142-2:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-17664-1-2022.yaml",
+        "id": "ANSI/AAMI/ISO 17664-1:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-17664-2-2022.yaml",
+        "id": "ANSI/AAMI/ISO 17664-2:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-17664-2017-historical.yaml",
+        "id": "ANSI/AAMI/ISO 17664:2017 [HISTORICAL]",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-17665-1-2006-r-2013.yaml",
+        "id": "ANSI/AAMI/ISO 17665-1:2006/(R)2013",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-17665-2024.yaml",
+        "id": "ANSI/AAMI/ISO 17665:2024",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-18241-2016.yaml",
+        "id": "ANSI/AAMI/ISO 18241:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-18242-2016.yaml",
+        "id": "ANSI/AAMI/ISO 18242:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-18472-2022.yaml",
+        "id": "ANSI/AAMI/ISO 18472:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-20857-2010-r-2015.yaml",
+        "id": "ANSI/AAMI/ISO 20857:2010/(R)2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-22442-1-2016.yaml",
+        "id": "ANSI/AAMI/ISO 22442-1:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-22442-2-2016.yaml",
+        "id": "ANSI/AAMI/ISO 22442-2:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-22442-3-2007-r-2016.yaml",
+        "id": "ANSI/AAMI/ISO 22442-3:2007/(R)2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-23500-1-2019.yaml",
+        "id": "ANSI/AAMI/ISO 23500-1:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-23500-1-2024.yaml",
+        "id": "ANSI/AAMI/ISO 23500-1:2024",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-23500-2-2019.yaml",
+        "id": "ANSI/AAMI/ISO 23500-2:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-23500-2-2024.yaml",
+        "id": "ANSI/AAMI/ISO 23500-2:2024",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-23500-3-2019.yaml",
+        "id": "ANSI/AAMI/ISO 23500-3:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-23500-3-2024.yaml",
+        "id": "ANSI/AAMI/ISO 23500-3:2024",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-23500-4-2019.yaml",
+        "id": "ANSI/AAMI/ISO 23500-4:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-23500-4-2024.yaml",
+        "id": "ANSI/AAMI/ISO 23500-4:2024",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-23500-5-2019.yaml",
+        "id": "ANSI/AAMI/ISO 23500-5:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-23500-5-2024.yaml",
+        "id": "ANSI/AAMI/ISO 23500-5:2024",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-25539-1-2017.yaml",
+        "id": "ANSI/AAMI/ISO 25539-1:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-25539-2-2012.yaml",
+        "id": "ANSI/AAMI/ISO 25539-2:2012",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-25539-3-2011-r-2015.yaml",
+        "id": "ANSI/AAMI/ISO 25539-3:2011/(R)2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-27185-2012-r-2017.yaml",
+        "id": "ANSI/AAMI/ISO 27185:2012/(R)2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-5840-1-2015-historical.yaml",
+        "id": "ANSI/AAMI/ISO 5840-1:2015 [HISTORICAL]",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-5840-1-2022.yaml",
+        "id": "ANSI/AAMI/ISO 5840-1:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-5840-2-2015-historical.yaml",
+        "id": "ANSI/AAMI/ISO 5840-2:2015 [HISTORICAL]",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-5840-2-2022.yaml",
+        "id": "ANSI/AAMI/ISO 5840-2:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-5840-3-2013-historical.yaml",
+        "id": "ANSI/AAMI/ISO 5840-3:2013 [HISTORICAL]",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-5840-3-2022.yaml",
+        "id": "ANSI/AAMI/ISO 5840-3:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-7198-2016.yaml",
+        "id": "ANSI/AAMI/ISO 7198:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-7199-2016.yaml",
+        "id": "ANSI/AAMI/ISO 7199:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-80369-1-2018.yaml",
+        "id": "ANSI/AAMI/ISO 80369-1:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-80369-20-2015.yaml",
+        "id": "ANSI/AAMI/ISO 80369-20:2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-80369-3-2016-a1-2019.yaml",
+        "id": "ANSI/AAMI/ISO 80369-3:2016/A1:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-80369-3-2016.yaml",
+        "id": "ANSI/AAMI/ISO 80369-3:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-80369-5-2016.yaml",
+        "id": "ANSI/AAMI/ISO 80369-5:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-80369-6-2016.yaml",
+        "id": "ANSI/AAMI/ISO 80369-6:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-80369-7-2016.yaml",
+        "id": "ANSI/AAMI/ISO 80369-7:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-81060-1-2007-r-2013.yaml",
+        "id": "ANSI/AAMI/ISO 81060-1:2007/(R)2013",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-81060-2-2019.yaml",
+        "id": "ANSI/AAMI/ISO 81060-2:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-8637-1-2017.yaml",
+        "id": "ANSI/AAMI/ISO 8637-1:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-8637-2-2018.yaml",
+        "id": "ANSI/AAMI/ISO 8637-2:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-8637-3-2018.yaml",
+        "id": "ANSI/AAMI/ISO 8637-3:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-tir10993-19-2006.yaml",
+        "id": "ANSI/AAMI/ISO TIR10993-19:2006",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-tir10993-20-2006.yaml",
+        "id": "ANSI/AAMI/ISO TIR10993-20:2006",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-tir13004-2013-r-2016.yaml",
+        "id": "ANSI/AAMI/ISO TIR13004:2013/(R)2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-tir16775-2014.yaml",
+        "id": "ANSI/AAMI/ISO TIR16775:2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-tir17665-2-2009-r-2016.yaml",
+        "id": "ANSI/AAMI/ISO TIR17665-2:2009/(R)2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-tir19024-2016.yaml",
+        "id": "ANSI/AAMI/ISO TIR19024:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-tir23810-2012-r-2015.yaml",
+        "id": "ANSI/AAMI/ISO TIR23810:2012/(R)2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-iso-tir37137-2014.yaml",
+        "id": "ANSI/AAMI/ISO TIR37137:2014",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-mp80601-2-49-2020.yaml",
+        "id": "ANSI/AAMI MP80601-2-49:2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-ns4-2013-r-2017.yaml",
+        "id": "ANSI/AAMI NS4:2013/(R)2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-pb70-2012-historical.yaml",
+        "id": "ANSI/AAMI PB70:2012 [HISTORICAL]",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-pb70-2012-redline-version.yaml",
+        "id": "ANSI/AAMI PB70:2012 (Redline Version)",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-pb70-2022-redline.yaml",
+        "id": "ANSI/AAMI PB70:2022 (Redline)",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-pb70-2022.yaml",
+        "id": "ANSI/AAMI PB70:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-pc76-2021-a1-2026.yaml",
+        "id": "ANSI/AAMI PC76:2021/A1:2026",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-pc76-2021.yaml",
+        "id": "ANSI/AAMI PC76:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-rd47-2020.yaml",
+        "id": "ANSI/AAMI RD47:2020",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st108-2023.yaml",
+        "id": "ANSI/AAMI ST108:2023",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st15883-2-2013-r-2015.yaml",
+        "id": "ANSI/AAMI ST15883-2:2013/(R)2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st15883-3-2012-r-2015.yaml",
+        "id": "ANSI/AAMI ST15883-3:2012/(R)2015",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st24-1999-r-2018.yaml",
+        "id": "ANSI/AAMI ST24:1999/(R)2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st40-2004-r-2018.yaml",
+        "id": "ANSI/AAMI ST40:2004/(R)2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st41-2008-r-2018.yaml",
+        "id": "ANSI/AAMI ST41:2008/(R)2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st50-2004-r-2018.yaml",
+        "id": "ANSI/AAMI ST50:2004/(R)2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st55-2016.yaml",
+        "id": "ANSI/AAMI ST55:2016",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st58-2013.yaml",
+        "id": "ANSI/AAMI ST58:2013",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st65-2008-r-2018.yaml",
+        "id": "ANSI/AAMI ST65:2008/(R)2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st67-2019.yaml",
+        "id": "ANSI/AAMI ST67:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st72-2019.yaml",
+        "id": "ANSI/AAMI ST72:2019",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st77-2013-r-2018.yaml",
+        "id": "ANSI/AAMI ST77:2013/(R)2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st79-2017-r-2022.yaml",
+        "id": "ANSI/AAMI ST79:2017/(R)2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st8-2013-r-2018.yaml",
+        "id": "ANSI/AAMI ST8:2013/(R)2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st8-2026.yaml",
+        "id": "ANSI/AAMI ST8:2026",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st90-2017.yaml",
+        "id": "ANSI/AAMI ST90:2017",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st91-2021.yaml",
+        "id": "ANSI/AAMI ST91:2021",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-st98-2022.yaml",
+        "id": "ANSI/AAMI ST98:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-sw91-2018.yaml",
+        "id": "ANSI/AAMI SW91:2018",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-sw96-2023.yaml",
+        "id": "ANSI/AAMI SW96:2023",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-ul-2800-1-1-2022.yaml",
+        "id": "ANSI/AAMI/UL 2800-1-1:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-ul-2800-1-2-2022.yaml",
+        "id": "ANSI/AAMI/UL 2800-1-2:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-ul-2800-1-2022.yaml",
+        "id": "ANSI/AAMI/UL 2800-1:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/ansi-aami-ul-2800-1-3-2022.yaml",
+        "id": "ANSI/AAMI/UL 2800-1-3:2022",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/corrigendum-1-to-ansi-aami-eq110-2024.yaml",
+        "id": "Corrigendum 1 to ANSI/AAMI EQ110:2024",
+        "error": "no pubid class is declared"
+      },
+      {
+        "file": "data/the-quality-management-system-compendium.yaml",
+        "id": "The Quality Management System Compendium",
+        "error": "no pubid class is declared"
+      }
+    ],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-26T12:41:58+00:00",
+  "finished_at": "2026-12-26T12:45:19+00:00",
+  "duration_seconds": 200.153,
+  "version": 1,
+  "dataset": "aami",
+  "repository": "relaton/relaton-data-aami",
+  "run_id": "51949201816",
+  "source_revision": "7c36d26ee1636b30678b645009c293a702df61b5",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": true,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 4,
+    "retries": 2,
+    "throttled": 2
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 4,
+    "slept": 0.0,
+    "throttle_rounds": 0,
+    "throttled": 2,
+    "gave_up": false
+  }
+}

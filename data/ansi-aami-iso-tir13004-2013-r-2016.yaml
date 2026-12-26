@@ -1,0 +1,57 @@
+---
+id: ANSIAAMIISOTIR130042013R2016
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: 'ANSI/AAMI/ISO TIR13004:2013/(R)2016; Sterilization of health care products—Radiation—
+    Substantiation of a selected sterilization dose: Method VDmaxSD'
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570205040
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570205040
+docidentifier:
+- content: ANSI/AAMI/ISO TIR13004:2013/(R)2016
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570205040
+  type: DOI
+- content: '9781570205040'
+  type: ISBN
+date:
+- type: issued
+  at: '2013-09-03'
+- type: published
+  at: '2013-09-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2013'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: technical-information-report
+  flavor: aami

@@ -1,0 +1,58 @@
+---
+id: AAMITIR562013R2020
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: AAMI TIR56:2013/(R)2020; Guidance for the development, validation and routine
+    control of an ethylene oxide sterilization process utilizing flexible bag systems
+    for the sterilization of medical devices
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570205194
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570205194
+docidentifier:
+- content: AAMI TIR56:2013/(R)2020
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570205194
+  type: DOI
+- content: '9781570205194'
+  type: ISBN
+date:
+- type: issued
+  at: '2013-12-27'
+- type: published
+  at: '2013-12-27'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2013'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: technical-information-report
+  flavor: aami

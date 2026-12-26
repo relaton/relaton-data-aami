@@ -1,0 +1,56 @@
+---
+id: ANSIAAMIST502004R2018
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/AAMI ST50:2004/(R)2018; Dry heat (heated air) sterilizers
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570202131
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570202131
+docidentifier:
+- content: ANSI/AAMI ST50:2004/(R)2018
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570202131
+  type: DOI
+- content: '9781570202131'
+  type: ISBN
+date:
+- type: issued
+  at: 2004-01
+- type: published
+  at: 2004-01
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2004'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: standard
+  flavor: aami

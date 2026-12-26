@@ -1,0 +1,57 @@
+---
+id: ANSIAAMIISO10993122012
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: 'ANSI/AAMI/ISO 10993-12:2012; Biological evaluation of medical devices
+    — Part 12: Sample preparation and reference materials'
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570204500
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570204500
+docidentifier:
+- content: ANSI/AAMI/ISO 10993-12:2012
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570204500
+  type: DOI
+- content: '9781570204500'
+  type: ISBN
+date:
+- type: issued
+  at: '2012-07-20'
+- type: published
+  at: '2012-07-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2012'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: standard
+  flavor: aami

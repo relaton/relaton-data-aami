@@ -1,0 +1,59 @@
+---
+id: ANSIAAMIISO141602011R2016
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/AAMI/ISO 14160:2011/(R)2016; Sterilization of health care products
+    — Liquid chemical sterilizing agents for single-use medical devices utilizing
+    animal tissues and their derivatives — Requirements for characterization, development,
+    validation and routine control of a sterilization process for medical devices
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570204333
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570204333
+docidentifier:
+- content: ANSI/AAMI/ISO 14160:2011/(R)2016
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570204333
+  type: DOI
+- content: '9781570204333'
+  type: ISBN
+date:
+- type: issued
+  at: '2011-08-10'
+- type: published
+  at: '2011-08-10'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2011'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: standard
+  flavor: aami

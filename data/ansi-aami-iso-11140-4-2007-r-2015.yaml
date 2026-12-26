@@ -1,0 +1,58 @@
+---
+id: ANSIAAMIISO1114042007R2015
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: 'ANSI/AAMI/ISO 11140-4:2007/(R)2015; Sterilization of health care products
+    — Chemical indicators — Part 4: Class 2 indicators as an alternative to Bowie
+    and Dick test for detection of steam penetration'
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570202902
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570202902
+docidentifier:
+- content: ANSI/AAMI/ISO 11140-4:2007/(R)2015
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570202902
+  type: DOI
+- content: '9781570202902'
+  type: ISBN
+date:
+- type: issued
+  at: '2007-03-20'
+- type: published
+  at: '2007-03-20'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2007'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: standard
+  flavor: aami

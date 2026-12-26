@@ -1,0 +1,57 @@
+---
+id: ANSIAAMIISOTIR238102012R2015
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/AAMI/ISO TIR23810:2012/(R)2015; Cardiovascular implants and artificial
+    organs — Checklist for preoperative extracorporeal circulation equipment setup
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570204463
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570204463
+docidentifier:
+- content: ANSI/AAMI/ISO TIR23810:2012/(R)2015
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570204463
+  type: DOI
+- content: '9781570204463'
+  type: ISBN
+date:
+- type: issued
+  at: '2011-11-30'
+- type: published
+  at: '2011-11-30'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2012'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: technical-information-report
+  flavor: aami

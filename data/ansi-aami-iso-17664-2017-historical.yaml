@@ -1,0 +1,58 @@
+---
+id: ANSIAAMIISO176642017HISTORICAL
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/AAMI/ISO 17664:2017 [HISTORICAL]; Processing of health care products—Information
+    to be provided by the medical device manufacturer for the processing of medical
+    devices
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570206856
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570206856
+docidentifier:
+- content: ANSI/AAMI/ISO 17664:2017 [HISTORICAL]
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570206856
+  type: DOI
+- content: '9781570206856'
+  type: ISBN
+date:
+- type: issued
+  at: '2017-08-11'
+- type: published
+  at: '2017-08-11'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2017'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: standard
+  flavor: aami

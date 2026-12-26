@@ -1,0 +1,57 @@
+---
+id: ANSIAAMIPB702012HISTORICAL
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/AAMI PB70:2012 [HISTORICAL]; Liquid barrier performance and classification
+    of protective apparel and drapes intended for use in health care facilities
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570204487
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570204487
+docidentifier:
+- content: ANSI/AAMI PB70:2012 [HISTORICAL]
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570204487
+  type: DOI
+- content: '9781570204487'
+  type: ISBN
+date:
+- type: issued
+  at: '2012-05-03'
+- type: published
+  at: '2012-05-03'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2012'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: standard
+  flavor: aami

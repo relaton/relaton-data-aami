@@ -1,0 +1,61 @@
+---
+id: ANSIAAMIPC762021A12026
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/AAMI PC76:2021/A1:2026; Active implantable medical devices—Requirements
+    and test protocols for safety of patients with pacemakers and ICDs exposed to
+    magnetic resonance imaging
+  type: main
+- script: Latn
+  content: AMENDMENT 1
+  type: subtitle
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570209369
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570209369
+docidentifier:
+- content: ANSI/AAMI PC76:2021/A1:2026
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570209369
+  type: DOI
+- content: '9781570209369'
+  type: ISBN
+date:
+- type: issued
+  at: '2026-04-17'
+- type: published
+  at: '2026-04-17'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2021'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: standard
+  flavor: aami

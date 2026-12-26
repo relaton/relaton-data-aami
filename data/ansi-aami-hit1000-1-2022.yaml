@@ -1,0 +1,57 @@
+---
+id: ANSIAAMIHIT100012022
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: 'ANSI/AAMI HIT1000-1:2022; Safety and effectiveness of health IT software
+    and systems—Part 1: Fundamental concepts, principles, and requirements'
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570208409
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570208409
+docidentifier:
+- content: ANSI/AAMI HIT1000-1:2022
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570208409
+  type: DOI
+- content: '9781570208409'
+  type: ISBN
+date:
+- type: issued
+  at: '2022-01-25'
+- type: published
+  at: '2022-01-25'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2022'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: standard
+  flavor: aami

@@ -1,0 +1,57 @@
+---
+id: ANSIAAMIST652008R2018
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/AAMI ST65:2008/(R)2018; Processing of reusable surgical textiles for
+    use in health care facilities
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570203367
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570203367
+docidentifier:
+- content: ANSI/AAMI ST65:2008/(R)2018
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570203367
+  type: DOI
+- content: '9781570203367'
+  type: ISBN
+date:
+- type: issued
+  at: 2009-01
+- type: published
+  at: 2009-01
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2008'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: standard
+  flavor: aami

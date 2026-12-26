@@ -1,0 +1,57 @@
+---
+id: ANSIAAMIST772013R2018
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/AAMI ST77:2013/(R)2018; Containment devices for reusable medical device
+    sterilization
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570204852
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570204852
+docidentifier:
+- content: ANSI/AAMI ST77:2013/(R)2018
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570204852
+  type: DOI
+- content: '9781570204852'
+  type: ISBN
+date:
+- type: issued
+  at: 2013-01
+- type: published
+  at: 2013-01
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2013'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: reaffirmed
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: standard
+  flavor: aami

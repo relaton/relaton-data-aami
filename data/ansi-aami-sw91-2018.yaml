@@ -1,0 +1,56 @@
+---
+id: ANSIAAMISW912018
+schema_version: v1.5.6
+type: standard
+title:
+- script: Latn
+  content: ANSI/AAMI SW91:2018; Classification of defects in health software
+  type: main
+source:
+- type: DOI
+  content: https://doi.org/10.2345/9781570207075
+- type: src
+  content: http://array.aami.org/doi/book/10.2345/9781570207075
+docidentifier:
+- content: ANSI/AAMI SW91:2018
+  type: AAMI
+  primary: true
+- content: 10.2345/9781570207075
+  type: DOI
+- content: '9781570207075'
+  type: ISBN
+date:
+- type: issued
+  at: '2018-10-09'
+- type: published
+  at: '2018-10-09'
+contributor:
+- role:
+  - type: publisher
+  organization:
+    name:
+    - language: en
+      script: Latn
+      content: Association for the Advancement of Medical Instrumentation
+    abbreviation:
+      content: AAMI
+    identifier:
+    - type: uri
+      content: https://www.aami.org/
+edition:
+  content: '2018'
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: published
+place:
+- city: Arlington
+  region:
+  - content: VA
+ext:
+  doctype:
+    content: standard
+  flavor: aami
