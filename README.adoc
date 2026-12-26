@@ -1,0 +1,49 @@
+= relaton-data-aami
+
+Bibliographic data of the Association for the Advancement of Medical Instrumentation (AAMI) publications in Relaton YAML format, for the
+`Relaton::Aami` flavor of the
+https://github.com/relaton/relaton[relaton] gem.
+
+== Source
+
+AAMI deposits its publications with Crossref under prefix `10.2345`, typed `book` — 358 deposits at the 2026-12-26 count, the whole corpus in one cursor page. A deposit's title states the designation in front of its own title (`AAMI TIR97:2019; Principles for medical device security…`). 303 deposits carry a designation; the 55 guides and monographs that state none are skipped.
+
+Only factual bibliographic metadata is copied: the designation, title,
+publication dates, edition, status, relations and the publisher as the
+source states them.
+
+== Contents
+
+`data/*.yaml`:: one Relaton YAML document per AAMI publication
+`index-v2.yaml`, `index-v2.zip`:: the pubid (`Pubid::Aami::Identifier`)
+  index
+
+A designation `Pubid::Aami` cannot read yet — the grammar is not in a pubid
+release (relaton/relaton#951) — is written to `data/` but left out of
+index-v2, so the index stays empty until the grammar lands.
+
+The machine index (manifest and shards) is published on GitHub Pages at
+https://relaton.github.io/relaton-data-aami/ and read by
+`Relaton::Aami::Bibliography`.
+
+== Crawl
+
+[source,sh]
+----
+bundle install
+bundle exec relaton-fetch aami        # crawl into ./
+bundle exec relaton-fetch check aami  # round-trip check of data/*.yaml
+bundle exec ruby check_data.rb              # the shared check-data workflow
+----
+
+The daily `Crawler` workflow runs `relaton-fetch aami`, records
+`provenance.json` and `crawl-report.json`, and commits the result. `Deploy`
+then publishes the Pages index, and `api.relaton.org ingest` tells the API
+to re-ingest the flavor.
+
+== Workflows
+
+The files in `.github/workflows/` are managed by
+https://github.com/relaton/support[relaton/support] (Cimas), except
+`api-relaton-dispatch.yml`, which this repo owns. Do not edit the synced
+ones here: change the templates in `support/cimas-config/gh-actions/`.
