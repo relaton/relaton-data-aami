@@ -3,13 +3,9 @@
 source "https://rubygems.org"
 
 # The AAMI flavor lives in the combined `relaton` gem (Relaton::Aami).
-# 3.1.68 is the first release that carries it, but relaton-fetch's registry
-# loads `Relaton::Api` (relaton/relaton#958), which no release carries yet:
-# use git main until the next release does, then switch to
-# `gem "relaton", "~> 3.1", ">= 3.1.69"`.
-gem "relaton",
-    git: "https://github.com/relaton/relaton.git",
-    branch: "main"
+# 3.1.69 carries it along with `Relaton::Api` (relaton/relaton#958), which
+# relaton-fetch's registry loads.
+gem "relaton", "~> 3.1", ">= 3.1.69"
 
 # Pubid reads the designations and the index-v2 rows. Pubid::Aami is not in
 # a release yet (relaton/relaton#951): until it is, the crawl writes every
