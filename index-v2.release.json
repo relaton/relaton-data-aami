@@ -1,11 +1,11 @@
 {
   "version": 1,
   "index": "index-v2",
-  "sha256": "2e2cf5053eb8c649cb2e7bbab350c4944e77287f0b729579110117ba475c3bf2",
-  "bytes": 4315,
-  "count": 298,
-  "generated": "2026-12-27T06:54:13Z",
-  "source_revision": "fa612a0dedb48c2c7ebc012cf5f8af1cd0e69dec",
-  "run_id": "52071502625",
+  "sha256": "9a2f4250f33643b01004dd6fba8b7969d92e0786c33d6058d9388899c4d4d547",
+  "bytes": 4207,
+  "count": 289,
+  "generated": "2026-12-27T16:46:58Z",
+  "source_revision": "51d8ee0dd9d4dc99a50ecf2cd3eabe264a8588d6",
+  "run_id": "52139873523",
   "repository": "relaton/relaton-data-aami"
 }

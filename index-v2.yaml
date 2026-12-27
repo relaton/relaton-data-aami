@@ -170,16 +170,6 @@
   :file: data/ansi-aami-iso-tir10993-19-2006.yaml
 - :id:
     _type: pubid:aami:standard
-    number: 10993-2
-    copublishers:
-    - body: ISO
-    year: '2006'
-    reaffirmation: '2014'
-    accreditors:
-    - body: ANSI
-  :file: data/ansi-aami-iso-10993-2-2006-r-2014.yaml
-- :id:
-    _type: pubid:aami:standard
     number: 10993-20
     copublishers:
     - body: ISO
@@ -1363,12 +1353,6 @@
   :file: data/ansi-aami-iso-tir37137-2014.yaml
 - :id:
     _type: pubid:aami:standard
-    number: '38'
-    series: TIR
-    year: '2019'
-  :file: data/aami-tir38-2019.yaml
-- :id:
-    _type: pubid:aami:standard
     number: '39'
     series: TIR
     year: '2009'
@@ -1440,12 +1424,6 @@
     year: '2023'
     variant: Redline
   :file: data/aami-tir45-2023-redline.yaml
-- :id:
-    _type: pubid:aami:standard
-    number: '45'
-    series: TIR
-    year: '2023'
-  :file: data/aami-tir45-2023.yaml
 - :id:
     _type: pubid:aami:standard
     number: '47'
@@ -1574,13 +1552,6 @@
     accreditors:
     - body: ANSI
   :file: data/ansi-aami-eq56-2013.yaml
-- :id:
-    _type: pubid:aami:standard
-    number: '57'
-    series: TIR
-    year: '2016'
-    reaffirmation: '2019'
-  :file: data/aami-tir57-2016-r-2019.yaml
 - :id:
     _type: pubid:aami:standard
     number: '57'
@@ -1797,16 +1768,6 @@
     accreditors:
     - body: ANSI
   :file: data/ansi-aami-iec-60601-2-25-2011-r-2016.yaml
-- :id:
-    _type: pubid:aami:standard
-    number: 60601-2-27
-    copublishers:
-    - body: IEC
-    year: '2011'
-    reaffirmation: '2016'
-    accreditors:
-    - body: ANSI
-  :file: data/ansi-aami-iec-60601-2-27-2011-r-2016.yaml
 - :id:
     _type: pubid:aami:standard
     number: 60601-2-39
@@ -2074,14 +2035,6 @@
     series: TIR
     year: '2017'
   :file: data/aami-tir72-2017.yaml
-- :id:
-    _type: pubid:aami:standard
-    number: '72'
-    series: ST
-    year: '2019'
-    accreditors:
-    - body: ANSI
-  :file: data/ansi-aami-st72-2019.yaml
 - :id:
     _type: pubid:aami:standard
     number: '74'
@@ -2416,15 +2369,6 @@
   :file: data/ansi-aami-iec-80601-2-58-2024.yaml
 - :id:
     _type: pubid:aami:standard
-    number: 80601-2-77
-    copublishers:
-    - body: IEC
-    year: '2020'
-    accreditors:
-    - body: ANSI
-  :file: data/ansi-aami-iec-80601-2-77-2020.yaml
-- :id:
-    _type: pubid:aami:standard
     number: 80601-2-78
     copublishers:
     - body: IEC
@@ -2432,16 +2376,6 @@
     accreditors:
     - body: ANSI
   :file: data/ansi-aami-iec-80601-2-78-2020.yaml
-- :id:
-    _type: pubid:aami:standard
-    number: 81060-1
-    copublishers:
-    - body: ISO
-    year: '2007'
-    reaffirmation: '2013'
-    accreditors:
-    - body: ANSI
-  :file: data/ansi-aami-iso-81060-1-2007-r-2013.yaml
 - :id:
     _type: pubid:aami:standard
     number: 81060-2
@@ -2477,15 +2411,6 @@
     accreditors:
     - body: ANSI
   :file: data/ansi-aami-iso-8637-1-2017.yaml
-- :id:
-    _type: pubid:aami:standard
-    number: 8637-2
-    copublishers:
-    - body: ISO
-    year: '2018'
-    accreditors:
-    - body: ANSI
-  :file: data/ansi-aami-iso-8637-2-2018.yaml
 - :id:
     _type: pubid:aami:standard
     number: 8637-3

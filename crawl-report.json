@@ -1,14 +1,14 @@
 {
   "counts": {
-    "records_seen": 303,
-    "records_enumerated": 303,
-    "records_skipped": 303,
+    "records_seen": 294,
+    "records_enumerated": 294,
+    "records_skipped": 294,
     "records_fetched": 0,
     "records_unchanged": 0,
     "records_written": 0,
     "records_failed": 0,
     "records_unindexed": 5,
-    "records_pruned": 0,
+    "records_pruned": 9,
     "prune_refused": 0,
     "collisions": 0,
     "sources_fetched": 0,
@@ -22,12 +22,12 @@
       {
         "file": "data/aami-hit1000-3-ps-2019.yaml",
         "id": "AAMI HIT1000-3 (PS):2019",
-        "error": "Failed to match: expected one of [[\\x30-\\x39], 'Redline Version', 'Redline', 'Consolidated Text', 'PRINT', 'ISO', 'IEC', 'w'] at line 1 char 17."
+        "error": "Failed to match: expected one of [[\\x30-\\x39], 'Redline Version', 'Redline', 'Consolidated Text', 'PRINT', 'PDF', 'ISO', 'IEC', 'w'] at line 1 char 17."
       },
       {
         "file": "data/aami-hit1000-4-ps-2020.yaml",
         "id": "AAMI HIT1000-4 (PS):2020",
-        "error": "Failed to match: expected one of [[\\x30-\\x39], 'Redline Version', 'Redline', 'Consolidated Text', 'PRINT', 'ISO', 'IEC', 'w'] at line 1 char 17."
+        "error": "Failed to match: expected one of [[\\x30-\\x39], 'Redline Version', 'Redline', 'Consolidated Text', 'PRINT', 'PDF', 'ISO', 'IEC', 'w'] at line 1 char 17."
       },
       {
         "file": "data/ansi-aami-iec-62304-2006-and-a1-2016.yaml",
@@ -45,18 +45,46 @@
         "error": "Failed to match: expected one of [[\\x41-\\x5a], '/'] at line 1 char 2."
       }
     ],
-    "pruned": [],
+    "pruned": [
+      {
+        "file": "aami-tir38-2019"
+      },
+      {
+        "file": "aami-tir45-2023"
+      },
+      {
+        "file": "aami-tir57-2016-r-2019"
+      },
+      {
+        "file": "ansi-aami-iec-60601-2-27-2011-r-2016"
+      },
+      {
+        "file": "ansi-aami-iec-80601-2-77-2020"
+      },
+      {
+        "file": "ansi-aami-iso-10993-2-2006-r-2014"
+      },
+      {
+        "file": "ansi-aami-iso-81060-1-2007-r-2013"
+      },
+      {
+        "file": "ansi-aami-iso-8637-2-2018"
+      },
+      {
+        "file": "ansi-aami-st72-2019"
+      }
+    ],
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-27T06:54:01+00:00",
-  "finished_at": "2026-12-27T06:54:13+00:00",
-  "duration_seconds": 11.47,
+  "started_at": "2026-12-27T16:46:46+00:00",
+  "finished_at": "2026-12-27T16:46:58+00:00",
+  "duration_seconds": 11.713,
   "version": 1,
   "dataset": "aami",
   "repository": "relaton/relaton-data-aami",
-  "run_id": "52071502625",
-  "source_revision": "fa612a0dedb48c2c7ebc012cf5f8af1cd0e69dec",
+  "run_id": "52139873523",
+  "source_revision": "51d8ee0dd9d4dc99a50ecf2cd3eabe264a8588d6",
   "options": {
     "output": ".",
     "limit": null,
