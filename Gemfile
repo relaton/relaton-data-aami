@@ -7,11 +7,10 @@ source "https://rubygems.org"
 # relaton-fetch's registry loads.
 gem "relaton", "~> 3.1", ">= 3.1.69"
 
-# Pubid reads the designations and the index-v2 rows. Pubid::Aami is not in
-# a release yet (relaton/relaton#951): until it is, the crawl writes every
-# record and the index stays empty. Raise the floor to the first release that
-# carries the grammar the day it lands.
-gem "pubid", "~> 2.0", ">= 2.0.90"
+# Pubid reads the designations and the index-v2 rows. Pubid::Aami first
+# shipped in 2.0.100; 2.0.101 completes it with the store's amendment,
+# variant and register tails (pubid/pubid#950).
+gem "pubid", "~> 2.0", ">= 2.0.101"
 
 # relaton-fetch is the producer side: the shared crawler.yml (relaton/support)
 # runs `bundle exec relaton-fetch aami` while this Gemfile names the gem.
