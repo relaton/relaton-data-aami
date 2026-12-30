@@ -49,14 +49,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-29T21:30:18+00:00",
-  "finished_at": "2026-12-29T21:30:27+00:00",
-  "duration_seconds": 9.952,
+  "started_at": "2026-12-30T20:52:55+00:00",
+  "finished_at": "2026-12-30T20:54:06+00:00",
+  "duration_seconds": 71.306,
   "version": 1,
   "dataset": "aami",
   "repository": "relaton/relaton-data-aami",
-  "run_id": "52617802139",
-  "source_revision": "69b99d736141e368d1f8fd2e378b14f79d017cb3",
+  "run_id": "52837627236",
+  "source_revision": "c51e0589a5726f711785e1e8070fb6a03dac8387",
   "options": {
     "output": ".",
     "limit": null,
@@ -75,16 +75,16 @@
     "positionals": []
   },
   "http": {
-    "requests": 2,
-    "retries": 0,
-    "throttled": 0
+    "requests": 3,
+    "retries": 1,
+    "throttled": 1
   },
   "pacing": {
     "gap": 0.5,
-    "requests": 2,
+    "requests": 3,
     "slept": 0.0,
     "throttle_rounds": 0,
-    "throttled": 0,
+    "throttled": 1,
     "gave_up": false
   }
 }
