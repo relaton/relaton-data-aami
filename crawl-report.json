@@ -7,7 +7,7 @@
     "records_unchanged": 0,
     "records_written": 0,
     "records_failed": 0,
-    "records_unindexed": 5,
+    "records_unindexed": 1,
     "records_pruned": 0,
     "prune_refused": 0,
     "collisions": 0,
@@ -20,26 +20,6 @@
     "failed": [],
     "unindexed": [
       {
-        "file": "data/aami-hit1000-3-ps-2019.yaml",
-        "id": "AAMI HIT1000-3 (PS):2019",
-        "error": "Failed to match: expected one of [[\\x30-\\x39], 'Redline Version', 'Redline', 'Consolidated Text', 'PRINT', 'PDF', 'ISO', 'IEC', 'w'] at line 1 char 17."
-      },
-      {
-        "file": "data/aami-hit1000-4-ps-2020.yaml",
-        "id": "AAMI HIT1000-4 (PS):2020",
-        "error": "Failed to match: expected one of [[\\x30-\\x39], 'Redline Version', 'Redline', 'Consolidated Text', 'PRINT', 'PDF', 'ISO', 'IEC', 'w'] at line 1 char 17."
-      },
-      {
-        "file": "data/ansi-aami-iec-62304-2006-and-a1-2016.yaml",
-        "id": "ANSI/AAMI/IEC 62304:2006 and A1:2016",
-        "error": "Failed to match: expected one of ['(R)', '(R', 'R(', '(', '&', 'Corrigendum', 'w', '['] at line 1 char 26."
-      },
-      {
-        "file": "data/corrigendum-1-to-ansi-aami-eq110-2024.yaml",
-        "id": "Corrigendum 1 to ANSI/AAMI EQ110:2024",
-        "error": "Failed to match: expected one of [[\\x41-\\x5a], '/'] at line 1 char 2."
-      },
-      {
         "file": "data/the-quality-management-system-compendium.yaml",
         "id": "The Quality Management System Compendium",
         "error": "Failed to match: expected one of [[\\x41-\\x5a], '/'] at line 1 char 2."
@@ -49,14 +29,14 @@
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-31T21:03:56+00:00",
-  "finished_at": "2026-12-31T21:04:04+00:00",
-  "duration_seconds": 8.139,
+  "started_at": "2027-01-01T21:29:41+00:00",
+  "finished_at": "2027-01-01T21:30:50+00:00",
+  "duration_seconds": 69.467,
   "version": 1,
   "dataset": "aami",
   "repository": "relaton/relaton-data-aami",
-  "run_id": "53037637873",
-  "source_revision": "694ce281ca6867acfa183728e00c13dc0f8c749c",
+  "run_id": "53202142213",
+  "source_revision": "7fb5c0c7c526a25f6281c5025d9a9a7b9bc947cb",
   "options": {
     "output": ".",
     "limit": null,
@@ -75,16 +55,16 @@
     "positionals": []
   },
   "http": {
-    "requests": 2,
-    "retries": 0,
-    "throttled": 0
+    "requests": 3,
+    "retries": 1,
+    "throttled": 1
   },
   "pacing": {
     "gap": 0.5,
-    "requests": 2,
+    "requests": 3,
     "slept": 0.0,
     "throttle_rounds": 0,
-    "throttled": 0,
+    "throttled": 1,
     "gave_up": false
   }
 }

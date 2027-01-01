@@ -15,6 +15,20 @@
   :file: data/ansi-aami-hit1000-1-2022.yaml
 - :id:
     _type: pubid:aami:standard
+    number: 1000-3
+    series: HIT
+    year: '2019'
+    ps_marker: PS
+  :file: data/aami-hit1000-3-ps-2019.yaml
+- :id:
+    _type: pubid:aami:standard
+    number: 1000-4
+    series: HIT
+    year: '2020'
+    ps_marker: PS
+  :file: data/aami-hit1000-4-ps-2020.yaml
+- :id:
+    _type: pubid:aami:standard
     number: '101'
     series: TIR
     year: '2021'
@@ -252,6 +266,15 @@
     year: '2005'
     reaffirmation: '2026'
   :file: data/aami-tir11-2005-r-2026.yaml
+- :id:
+    _type: pubid:aami:standard
+    number: '110'
+    series: EQ
+    year: '2024'
+    accreditors:
+    - body: ANSI
+    corrigendum: Corrigendum 1
+  :file: data/corrigendum-1-to-ansi-aami-eq110-2024.yaml
 - :id:
     _type: pubid:aami:standard
     number: '11135'
@@ -1897,6 +1920,20 @@
     accreditors:
     - body: ANSI
   :file: data/ansi-aami-iec-tir62296-2009.yaml
+- :id:
+    _type: pubid:aami:standard
+    number: '62304'
+    copublishers:
+    - body: IEC
+    year: '2006'
+    accreditors:
+    - body: ANSI
+    amendments:
+    - separator: " and "
+      kind: A
+      number: '1'
+      year: '2016'
+  :file: data/ansi-aami-iec-62304-2006-and-a1-2016.yaml
 - :id:
     _type: pubid:aami:standard
     number: '62348'
