@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-aami",
   "workflow": "Crawler",
-  "run_id": "53202142213",
+  "run_id": "53205101783",
   "run_attempt": "1",
-  "source_revision": "7fb5c0c7c526a25f6281c5025d9a9a7b9bc947cb",
+  "source_revision": "5186f74d897483d2e401b0a35aa9dfb1e24397a1",
   "crawler": "bundle exec relaton-fetch aami",
-  "crawled_at": "2027-01-01T21:30:51Z"
+  "crawled_at": "2027-01-01T21:54:35Z"
 }
